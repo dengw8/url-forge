@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>UrlForge — Options</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="options">
+    <header>
+      <h1>UrlForge — Rules</h1>
+      <p class="hint">
+        Rules are applied in order to every top-frame http(s) navigation,
+        before the request is sent. Use <strong>string</strong> for literal
+        replacement or <strong>regex</strong> for pattern matching.
+      </p>
+    </header>
+
+    <section class="toolbar">
+      <button id="addRule" class="primary">+ Add rule</button>
+      <button id="exportBtn">Export JSON</button>
+      <button id="importBtn">Import JSON</button>
+      <input id="importFile" type="file" accept="application/json" hidden />
+      <button id="resetBtn" class="danger">Reset to defaults</button>
+      <span id="status" class="status"></span>
+    </section>
+
+    <table class="rules-table">
+      <thead>
+        <tr>
+          <th style="width:60px;">On</th>
+          <th>Name</th>
+          <th style="width:100px;">Type</th>
+          <th>Pattern</th>
+          <th>Replacement</th>
+          <th style="width:100px;">Flags<br /><small>(regex)</small></th>
+          <th style="width:120px;">Actions</th>
+        </tr>
+      </thead>
+      <tbody id="ruleBody"></tbody>
+    </table>
+
+    <section class="tester">
+      <h2>Test</h2>
+      <label for="tInput">Input URL</label>
+      <textarea id="tInput" rows="2" placeholder="Paste a URL..."></textarea>
+      <button id="tRun" class="primary">Run rules</button>
+      <label for="tOutput">Output</label>
+      <textarea id="tOutput" rows="2" readonly></textarea>
+    </section>
+
+    <script src="options.js" type="module"></script>
+  </body>
+</html>

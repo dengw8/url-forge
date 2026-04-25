@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>UrlForge</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="popup">
+    <header>
+      <h1>UrlForge</h1>
+      <button id="openOptions" class="link">Manage rules</button>
+    </header>
+
+    <section>
+      <label for="testInput">Test a URL</label>
+      <textarea id="testInput" rows="3" placeholder="Paste a URL to preview the rewrite result..."></textarea>
+      <button id="previewBtn" class="primary">Preview</button>
+      <label for="testOutput">Result</label>
+      <textarea id="testOutput" rows="3" readonly></textarea>
+    </section>
+
+    <section>
+      <h2>Active rules</h2>
+      <ul id="ruleList" class="rule-list"></ul>
+    </section>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>

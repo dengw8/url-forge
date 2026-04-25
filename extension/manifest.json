@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "UrlForge",
+  "version": "1.0.0",
+  "description": "Forge your URLs: rewrite them with user-defined rules before the request is sent (e.g. decode \\u0026 → &, strip tracking params, redirect hosts).",
+  "permissions": [
+    "storage",
+    "tabs",
+    "webNavigation",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "UrlForge",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
